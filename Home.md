@@ -1,1 +1,3 @@
-Team 6 Wiki
+# Team 6 Main Page
+
+## Notes
